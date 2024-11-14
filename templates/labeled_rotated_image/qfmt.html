@@ -12,7 +12,7 @@
         var img = container.querySelector("img"); // Find the img element
         if (img) {
             img.onload = function() {
-                var degrees = Math.random() * 360; // Generate a random rotation between 0 and 360 degrees
+                var degrees = 45 + Math.random() * 270; // Generate a random rotation between 45 and 315 degrees
                 img.style.transform = "rotate(" + degrees + "deg)"; // Apply rotation to the image
             };
 
