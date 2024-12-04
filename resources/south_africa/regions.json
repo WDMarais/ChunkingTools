@@ -1,0 +1,14 @@
+[
+    {
+        "label": "lso-swz-moz",
+        "highlight_regions": ["lesotho", "eswatini", "mozambique"]
+    },
+    {
+        "label": "bwa-swz-moz",
+        "highlight_regions": ["botswana", "eswatini", "mozambique"]
+    },
+    {
+        "label": "zwe-nam-zaf",
+        "highlight_regions": ["zimbabwe", "namibia", "south_africa"]
+    }
+]

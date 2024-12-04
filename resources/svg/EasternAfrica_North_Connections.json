@@ -1,0 +1,264 @@
+{
+    "arabian_sea": [
+        "gulf_of_aden",
+        "indian_ocean",
+        "socotra_island",
+        "somalia",
+        "somaliland",
+        "yemen"
+    ],
+    "burundi": [
+        "drc",
+        "lake_tanganyika",
+        "lake_victoria",
+        "rwanda",
+        "tanzania"
+    ],
+    "central_african_republic": [
+        "chad",
+        "drc",
+        "roc",
+        "south_sudan",
+        "sudan"
+    ],
+    "chad": [
+        "central_african_republic",
+        "libya",
+        "sudan"
+    ],
+    "djibouti": [
+        "eritrea",
+        "ethiopia",
+        "gulf_of_aden",
+        "lake_tana",
+        "red_sea",
+        "somaliland",
+        "yemen"
+    ],
+    "drc": [
+        "burundi",
+        "central_african_republic",
+        "lake_albert",
+        "lake_mweru",
+        "lake_tanganyika",
+        "roc",
+        "rwanda",
+        "south_sudan",
+        "uganda"
+    ],
+    "egypt": [
+        "libya",
+        "red_sea",
+        "sudan",
+        "toshka_lakes"
+    ],
+    "eritrea": [
+        "djibouti",
+        "ethiopia",
+        "lake_tana",
+        "lake_turkana",
+        "red_sea",
+        "sudan",
+        "yemen"
+    ],
+    "ethiopia": [
+        "djibouti",
+        "eritrea",
+        "kenya",
+        "lake_tana",
+        "lake_turkana",
+        "somalia",
+        "somaliland",
+        "south_sudan",
+        "sudan"
+    ],
+    "gulf_of_aden": [
+        "arabian_sea",
+        "djibouti",
+        "red_sea",
+        "socotra_island",
+        "somalia",
+        "somaliland",
+        "yemen"
+    ],
+    "indian_ocean": [
+        "arabian_sea",
+        "kenya",
+        "mozambique",
+        "socotra_island",
+        "somalia",
+        "tanzania",
+        "zanzibar_islands"
+    ],
+    "kenya": [
+        "ethiopia",
+        "indian_ocean",
+        "lake_turkana",
+        "lake_victoria",
+        "south_sudan",
+        "uganda",
+        "zanzibar_islands"
+    ],
+    "lake_albert": [
+        "drc",
+        "south_sudan"
+    ],
+    "lake_malawi": [
+        "lake_tanganyika",
+        "mozambique",
+        "tanzania",
+        "zambia"
+    ],
+    "lake_mweru": [
+        "drc",
+        "zambia"
+    ],
+    "lake_tana": [
+        "djibouti",
+        "eritrea",
+        "ethiopia",
+        "sudan"
+    ],
+    "lake_tanganyika": [
+        "burundi",
+        "drc",
+        "lake_malawi",
+        "zambia"
+    ],
+    "lake_turkana": [
+        "eritrea",
+        "ethiopia",
+        "kenya",
+        "south_sudan",
+        "uganda"
+    ],
+    "lake_victoria": [
+        "burundi",
+        "kenya",
+        "rwanda",
+        "tanzania",
+        "uganda"
+    ],
+    "libya": [
+        "chad",
+        "egypt",
+        "sudan"
+    ],
+    "mozambique": [
+        "indian_ocean",
+        "lake_malawi",
+        "tanzania",
+        "zanzibar_islands"
+    ],
+    "red_sea": [
+        "djibouti",
+        "egypt",
+        "eritrea",
+        "gulf_of_aden",
+        "saudi_arabia",
+        "sudan",
+        "yemen"
+    ],
+    "roc": [
+        "central_african_republic",
+        "drc"
+    ],
+    "rwanda": [
+        "burundi",
+        "drc",
+        "lake_victoria",
+        "uganda"
+    ],
+    "saudi_arabia": [
+        "red_sea",
+        "yemen"
+    ],
+    "socotra_island": [
+        "arabian_sea",
+        "gulf_of_aden",
+        "indian_ocean",
+        "somalia",
+        "yemen"
+    ],
+    "somalia": [
+        "arabian_sea",
+        "ethiopia",
+        "gulf_of_aden",
+        "indian_ocean",
+        "socotra_island",
+        "yemen",
+        "zanzibar_islands"
+    ],
+    "somaliland": [
+        "arabian_sea",
+        "djibouti",
+        "ethiopia",
+        "gulf_of_aden",
+        "yemen"
+    ],
+    "south_sudan": [
+        "central_african_republic",
+        "drc",
+        "ethiopia",
+        "kenya",
+        "lake_albert",
+        "lake_turkana",
+        "sudan",
+        "uganda"
+    ],
+    "sudan": [
+        "central_african_republic",
+        "chad",
+        "egypt",
+        "eritrea",
+        "ethiopia",
+        "lake_tana",
+        "libya",
+        "red_sea",
+        "south_sudan",
+        "toshka_lakes"
+    ],
+    "tanzania": [
+        "burundi",
+        "indian_ocean",
+        "lake_malawi",
+        "lake_victoria",
+        "mozambique",
+        "zanzibar_islands"
+    ],
+    "toshka_lakes": [
+        "egypt",
+        "sudan"
+    ],
+    "uganda": [
+        "drc",
+        "kenya",
+        "lake_turkana",
+        "lake_victoria",
+        "rwanda",
+        "south_sudan"
+    ],
+    "yemen": [
+        "arabian_sea",
+        "djibouti",
+        "eritrea",
+        "gulf_of_aden",
+        "red_sea",
+        "saudi_arabia",
+        "socotra_island",
+        "somalia",
+        "somaliland"
+    ],
+    "zambia": [
+        "lake_malawi",
+        "lake_mweru",
+        "lake_tanganyika"
+    ],
+    "zanzibar_islands": [
+        "indian_ocean",
+        "kenya",
+        "mozambique",
+        "somalia",
+        "tanzania"
+    ]
+}
