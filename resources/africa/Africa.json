@@ -1,0 +1,474 @@
+[
+    {
+        "image": "EasternAfrica_NorthCentered01.png",
+        "regions": {
+            "tanzania": "#FFFF00",
+            "burundi": "#FF00FF",
+            "zanzibar": "#00FF00"
+        }
+    },
+    {
+        "image": "EasternAfrica_NorthCentered02.png",
+        "regions": {
+            "uganda": "#FF0000",
+            "lake_victoria": "#00FFFF",
+            "rwanda": "#FF00FF"
+        }
+    },
+    {
+        "image": "EasternAfrica_NorthCentered03.png",
+        "regions": {
+            "south_sudan": "#00FF00",
+            "drc": "#FF0000",
+            "central_african_republic": "#00FFFF"
+        }
+    },
+    {
+        "image": "EasternAfrica_NorthCentered04.png",
+        "regions": {
+            "indian_ocean": "#FF6600",
+            "kenya": "#00FF00",
+            "somalia": "#FFFF00"
+        }
+    },
+    {
+        "image": "EasternAfrica_NorthCentered05.png",
+        "regions": {
+            "ethiopia": "#00FF00",
+            "somaliland": "#FF6600",
+            "gulf_of_aden": "#FF00FF"
+        }
+    },
+    {
+        "image": "EasternAfrica_NorthCentered06.png",
+        "regions": {
+            "djibouti": "#FF6600",
+            "eritrea": "#FFFF00",
+            "arabian_peninsula": "#00FFFF"
+        }
+    },
+    {
+        "image": "EasternAfrica_NorthCentered07.png",
+        "regions": {
+            "sudan": "#00FF00",
+            "ethiopia": "#FFFF00",
+            "red_sea": "#C83737"
+        }
+    },
+    {
+        "image": "EasternAfrica_SouthCentered01.png",
+        "regions": {
+            "mozambique": "#FF00FF",
+            "zimbabwe": "#00FFFF",
+            "zambia": "#FFFF00"
+        }
+    },
+    {
+        "image": "EasternAfrica_SouthCentered02.png",
+        "regions": {
+            "mozambique_channel": "#00FF00",
+            "madagascar": "#00FFFF",
+            "indian_ocean": "#FFFF00"
+        }
+    },
+    {
+        "image": "EasternAfrica_SouthCentered03.png",
+        "regions": {
+            "malawi": "#FFFF00",
+            "tanzania": "#00FF00",
+            "drc": "#FF00FF"
+        }
+    },
+    {
+        "image": "EasternAfrica_SouthCentered04.png",
+        "regions": {
+            "lake_tanganyika": "#00FFFF",
+            "lake_malawi": "#FF6600",
+            "zanzibar": "#FF00FF"
+        }
+    },
+    {
+        "image": "EasternAfrica_SouthCentered05.png",
+        "regions": {
+            "lake_victoria": "#FF0000",
+            "rwanda": "#00FF00",
+            "burundi": "#00FFFF"
+        }
+    },
+    {
+        "image": "EasternAfrica_SouthCentered06.png",
+        "regions": {
+            "uganda": "#FF0000",
+            "kenya": "#FF6600",
+            "somalia": "#FF00FF"
+        }
+    },
+    {
+        "image": "MiddleAfrica_NorthCentered01.png",
+        "regions": {
+            "cameroon": "#FF00FF",
+            "equatorial_guinea": "#00FF00",
+            "gabon": "#00FFFF"
+        }
+    },
+    {
+        "image": "MiddleAfrica_NorthCentered02.png",
+        "regions": {
+            "insular_equatorial_guinea": "#FFFF00",
+            "gulf_of_guinea": "#00FF00",
+            "nigeria": "#00FFFF"
+        }
+    },
+    {
+        "image": "MiddleAfrica_NorthCentered03.png",
+        "regions": {
+            "central_african_republic": "#FF0000",
+            "republic_of_congo": "#00FF00",
+            "drc": "#FF6600"
+        }
+    },
+    {
+        "image": "MiddleAfrica_NorthCentered04.png",
+        "regions": {
+            "libya": "#FF00FF",
+            "sudan": "#FF0000",
+            "south_sudan": "#FF6600"
+        }
+    },
+    {
+        "image": "MiddleAfrica_NorthCentered05.png",
+        "regions": {
+            "benin": "#FFFF00",
+            "niger": "#FF00FF",
+            "chad": "#00FF00"
+        }
+    },
+    {
+        "image": "MiddleAfrica_SouthCentered01.png",
+        "regions": {
+            "namibia": "#FF00FF",
+            "botswana": "#00FF00",
+            "angola": "#00FFFF"
+        }
+    },
+    {
+        "image": "MiddleAfrica_SouthCentered02.png",
+        "regions": {
+            "zambia": "#FFFF00",
+            "lake_tanganyika": "#FF6600",
+            "tanzania": "#FF00FF"
+        }
+    },
+    {
+        "image": "MiddleAfrica_SouthCentered03.png",
+        "regions": {
+            "burundi": "#FF6600",
+            "lake_victoria": "#00FF00",
+            "uganda": "#00FFFF"
+        }
+    },
+    {
+        "image": "MiddleAfrica_SouthCentered04.png",
+        "regions": {
+            "drc": "#FFFF00",
+            "rwanda": "#FF6600",
+            "central_african_republic": "#00FFFF"
+        }
+    },
+    {
+        "image": "MiddleAfrica_SouthCentered05.png",
+        "regions": {
+            "republic_of_congo": "#FF6600",
+            "gabon": "#FF0000",
+            "cameroon": "#00FF00"
+        }
+    },
+    {
+        "image": "MiddleAfrica_SouthCentered06.png",
+        "regions": {
+            "equatorial_guinea": "#FF00FF",
+            "atlantic_ocean": "#00FFFF",
+            "bioko_island": "#FF0000"
+        }
+    },
+    {
+        "image": "NorthernAfrica_EastCentered01.png",
+        "regions": {
+            "algeria": "#FF00FF",
+            "tunisia": "#00FFFF",
+            "italy": "#00FF00"
+        }
+    },
+    {
+        "image": "NorthernAfrica_EastCentered02.png",
+        "regions": {
+            "libya": "#00FFFF",
+            "mediterranean_sea": "#FFFF00",
+            "peloponnese": "#FF6600"
+        }
+    },
+    {
+        "image": "NorthernAfrica_EastCentered03.png",
+        "regions": {
+            "cyprus": "#FF6600",
+            "egypt": "#FF00FF",
+            "turkey": "#FFFF00"
+        }
+    },
+    {
+        "image": "NorthernAfrica_EastCentered04.png",
+        "regions": {
+            "jordan": "#00FF00",
+            "nile_river": "#FF00FF",
+            "israel": "#FF6600"
+        }
+    },
+    {
+        "image": "NorthernAfrica_EastCentered05.png",
+        "regions": {
+            "saudi_arabia": "#FF0000",
+            "red_sea": "#00FF00",
+            "eritrea": "#FF6600"
+        }
+    },
+    {
+        "image": "NorthernAfrica_EastCentered06.png",
+        "regions": {
+            "ethiopia": "#FF6600",
+            "sudan": "#00FF00",
+            "south_sudan": "#00FFFF"
+        }
+    },
+    {
+        "image": "NorthernAfrica_EastCentered07.png",
+        "regions": {
+            "chad": "#FF0000",
+            "cameroon": "#FF6600",
+            "central_african_republic": "#FFFF00"
+        }
+    },
+    {
+        "image": "NorthernAfrica_EastCentered08.png",
+        "regions": {
+            "nigeria": "#FF6600",
+            "niger": "#FF00FF",
+            "algeria": "#FF0000"
+        }
+    },
+    {
+        "image": "NorthernAfrica_WestCentered01.png",
+        "regions": {
+            "mauritania": "#00FFFF",
+            "mali": "#00FF00",
+            "niger": "#FF00FF"
+        }
+    },
+    {
+        "image": "NorthernAfrica_WestCentered02.png",
+        "regions": {
+            "mediterranean_sea": "#FFFF00",
+            "tunisia": "#00FFFF",
+            "libya": "#FF00FF"
+        }
+    },
+    {
+        "image": "NorthernAfrica_WestCentered03.png",
+        "regions": {
+            "france": "#FF6600",
+            "sardinia": "#FF00FF",
+            "balearic_sea": "#00FFFF"
+        }
+    },
+    {
+        "image": "NorthernAfrica_WestCentered04.png",
+        "regions": {
+            "algeria": "#00FF00",
+            "spain": "#FFFF00",
+            "balearic_islands": "#FF6600"
+        }
+    },
+    {
+        "image": "NorthernAfrica_WestCentered05.png",
+        "regions": {
+            "alboran_sea": "#00FF00",
+            "portugal": "#FF00FF",
+            "bay_of_biscay": "#FFFF00"
+        }
+    },
+    {
+        "image": "NorthernAfrica_WestCentered06.png",
+        "regions": {
+            "strait_of_gibraltar": "#FF0000",
+            "atlantic_ocean": "#FFFF00",
+            "golfo_de_cadiz": "#FF00FF"
+        }
+    },
+    {
+        "image": "NorthernAfrica_WestCentered07.png",
+        "regions": {
+            "canary_islands": "#00FFFF",
+            "morocco": "#FF00FF",
+            "western_sahara": "#FF6600"
+        }
+    },
+    {
+        "image": "SouthernAfricaCentered01.png",
+        "regions": {
+            "south_africa": "#FF00FF",
+            "namibia": "#00FF00",
+            "botswana": "#FF0000"
+        }
+    },
+    {
+        "image": "SouthernAfricaCentered02.png",
+        "regions": {
+            "south_africa": "#FF00FF",
+            "lesotho": "#FFFF00",
+            "south_atlantic_ocean": "#00FFFF"
+        }
+    },
+    {
+        "image": "SouthernAfricaCentered03.png",
+        "regions": {
+            "eswatini": "#FFFF00",
+            "namibia": "#FF0000",
+            "botswana": "#FF6600"
+        }
+    },
+    {
+        "image": "SouthernAfricaCentered04.png",
+        "regions": {
+            "lesotho": "#00FF00",
+            "indian_ocean": "#FFFF00",
+            "namibia": "#FF6600"
+        }
+    },
+    {
+        "image": "SouthernAfricaCentered05.png",
+        "regions": {
+            "botswana": "#00FFFF",
+            "zimbabwe": "#FFFF00",
+            "mozambique": "#FF0000"
+        }
+    },
+    {
+        "image": "SouthernAfricaCentered06.png",
+        "regions": {
+            "botswana": "#00FF00",
+            "zimbabwe": "#C83737",
+            "zambia": "#FFFF00"
+        }
+    },
+    {
+        "image": "SouthernAfricaCentered07.png",
+        "regions": {
+            "namibia": "#00FF00",
+            "zambia": "#FFFF00",
+            "angola": "#FF00FF"
+        }
+    },
+    {
+        "image": "WesternAfrica_EastCentered01.png",
+        "regions": {
+            "gulf_of_guinea": "#FF00FF",
+            "bioko_island": "#00FFFF",
+            "equatorial_guinea": "#00FF00"
+        }
+    },
+    {
+        "image": "WesternAfrica_EastCentered02.png",
+        "regions": {
+            "gabon": "#FFFF00",
+            "republic_of_congo": "#00FF00",
+            "cameroon": "#FF00FF"
+        }
+    },
+    {
+        "image": "WesternAfrica_EastCentered03.png",
+        "regions": {
+            "nigeria": "#FF6600",
+            "central_african_republic": "#00FFFF",
+            "chad": "#FFFF00"
+        }
+    },
+    {
+        "image": "WesternAfrica_EastCentered04.png",
+        "regions": {
+            "niger": "#00FF00",
+            "algeria": "#FF0000",
+            "libya": "#FF6600"
+        }
+    },
+    {
+        "image": "WesternAfrica_EastCentered05.png",
+        "regions": {
+            "mali": "#FF0000",
+            "burkina_faso": "#FF6600",
+            "ivory_coast": "#FF00FF"
+        }
+    },
+    {
+        "image": "WesternAfrica_EastCentered06.png",
+        "regions": {
+            "ghana": "#FF0000",
+            "togo": "#FFFF00",
+            "benin": "#00FFFF"
+        }
+    },
+    {
+        "image": "WesternAfrica_WestCentered01.png",
+        "regions": {
+            "ghana": "#FFFF00",
+            "ivory_coast": "#FF00FF",
+            "burkina_faso": "#00FF00"
+        }
+    },
+    {
+        "image": "WesternAfrica_WestCentered02.png",
+        "regions": {
+            "niger": "#FFFF00",
+            "mali": "#00FFFF",
+            "algeria": "#FF6600"
+        }
+    },
+    {
+        "image": "WesternAfrica_WestCentered03.png",
+        "regions": {
+            "guinea_bissau": "#FF0000",
+            "bissagos_islands": "#FFFF00",
+            "atlantic_ocean": "#00FF00"
+        }
+    },
+    {
+        "image": "WesternAfrica_WestCentered04.png",
+        "regions": {
+            "senegal": "#FF00FF",
+            "gambia": "#00FFFF",
+            "cabo_verde_islands": "#FFFF00"
+        }
+    },
+    {
+        "image": "WesternAfrica_WestCentered05.png",
+        "regions": {
+            "liberia": "#FF0000",
+            "sierre_leone": "#00FF00",
+            "guinea": "#FFFF00"
+        }
+    },
+    {
+        "image": "WesternAfrica_WestCentered06.png",
+        "regions": {
+            "mauritania": "#FF6600",
+            "western_sahara": "#00FFFF",
+            "morocco": "#FF0000"
+        }
+    },
+    {
+        "image": "WesternAfrica_WestCentered07.png",
+        "regions": {
+            "canary_islands": "#FF00FF",
+            "atlantic_ocean": "#FFFF00",
+            "western_sahara": "#FF6600"
+        }
+    }
+]
